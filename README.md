@@ -1,6 +1,6 @@
 # Eventos Climáticos
 
-## Prints dos testes (feito no Insomnia)
+## Prints dos testes
 
 ### Listar Usuários
 ![Listar Usuários](./usuarios_listar.png.png)
